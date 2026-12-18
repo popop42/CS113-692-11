@@ -5,6 +5,7 @@
 ### learn about printf in C and more about git101
 
 ## WEEK 2
-### ...
+### learn about fgets, getchar
 
 ## WEEK 3
+### learn about function
