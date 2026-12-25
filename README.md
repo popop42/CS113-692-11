@@ -9,3 +9,6 @@
 
 ## WEEK 3
 ### learn about function
+
+## WEEK 4
+### learn about array
